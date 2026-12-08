@@ -74,7 +74,6 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
   font-weight: 500;
   font-size: 0.95rem;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--text-muted);
   text-decoration: none;
   position: relative;

@@ -82,37 +82,6 @@
       </div>
     </section>
 
-    <!-- ═══════════════ CONTACT ═══════════════ -->
-    <div class="container"><div class="divider"></div></div>
-    <section id="contact" class="section contact-section">
-      <div class="container">
-        <div class="contact-inner">
-          <h2 class="section-title">Contact</h2>
-          <p class="contact-sub">
-            Have a question or want to get in touch?
-          </p>
-          <div class="contact-links">
-            <a href="mailto:your@email.com" class="contact-link">
-              <span class="contact-link-icon">✉</span>
-              <span>jessemota836@gmail.com</span>
-            </a>
-            <a href="https://github.com/jessem836" target="_blank" rel="noopener" class="contact-link">
-              <span class="contact-link-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
-              </span>
-              <span>github</span>
-            </a>
-            <a href="https://www.linkedin.com/in/jessem836/" target="_blank" rel="noopener" class="contact-link">
-            <span class="contact-link-icon">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>   
-            </span>
-            <span>linkedin</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
   </main>
 </template>
 <style scoped>
@@ -149,7 +118,6 @@ position: relative; z-index: 1; padding-top: 8rem;
   font-family: 'Rajdhani', sans-serif;
   font-size: 0.8rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--accent);
   margin-bottom: 0.5rem;
 }
@@ -244,43 +212,6 @@ position: relative; z-index: 1; padding-top: 8rem;
   letter-spacing: 0.04em;
   margin-top: 0.5rem;
   transition: gap 0.2s;
-}
-
-/* ── Contact ────────────────────────────────────────────────── */
-.contact-inner {
-  max-width: 640px;
-}
-.contact-sub {
-  color: var(--text-muted);
-  margin-bottom: 2rem;
-  font-size: 1rem;
-  line-height: 1.7;
-}
-.contact-links {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-.contact-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  color: var(--text-muted);
-  font-size: 0.95rem;
-  text-decoration: none;
-  transition: color 0.2s;
-}
-.contact-link:hover { color: var(--accent); }
-.contact-link-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px; height: 34px;
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  color: var(--accent);
-  font-style: normal;
 }
 
 /* ── Responsive ─────────────────────────────────────────────── */

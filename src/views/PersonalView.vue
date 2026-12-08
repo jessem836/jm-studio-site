@@ -362,7 +362,6 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
   font-family: 'Rajdhani', sans-serif;
   font-size: 0.8rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--accent);
   margin-bottom: 0.5rem;
 }
@@ -393,7 +392,6 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
   font-family: 'Rajdhani', sans-serif;
   font-size: 1rem;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--text-muted);
 }
 
