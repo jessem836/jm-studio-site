@@ -70,7 +70,7 @@
           </RouterLink>
 
           <RouterLink to="/personal" class="preview-card preview-personal">
-            <h3 class="preview-title">About Me</h3>
+            <h3 class="preview-title">Personal</h3>
             <p class="preview-body">
               National Parks photography, Warhammer 40K, and a
               deeper look at who I am outside of IT and game development.

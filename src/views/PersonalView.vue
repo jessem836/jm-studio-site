@@ -17,7 +17,6 @@
     <!-- ═══════════════ ABOUT ═══════════════ -->
     <section class="section">
       <div class="container">
-        <h2 class="section-title">Hobbies</h2>
         <div class="about-extended">
           <div class="about-block">
             <h3 class="about-block-title">National Parks</h3>
@@ -367,7 +366,7 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 }
 .personal-hero {
   position: relative;
-  min-height: 45vh;
+  min-height: 40vh;
   display: flex;
   align-items: flex-end;
   padding-bottom: 4rem;

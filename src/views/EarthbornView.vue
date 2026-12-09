@@ -18,8 +18,6 @@
 
     <section class="section">
       <div class="container">
-        <h2 class="section-title">Earthborn Evo Codex</h2>
-          
         <RouterLink to="/codex" class="preview-card preview-game">
             <h3 class="preview-title">The Codex</h3>
             <p class="preview-body">
@@ -58,50 +56,24 @@
     <!-- ═══════════════ DEV NOTES ═══════════════ -->
     <section class="section">
       <div class="container">
-        <h2 class="section-title">Dev Notes</h2>
+        <h2 class="section-title">Development Notes</h2>
         <p class="dev-intro">
-          Progess updates as well as notes during development.
+           Screenshots and dev notes from the development of Earthborn Evo.
         </p>
-        <div class="devnotes-list">
-          <article class="devnote-card" v-for="note in devNotes" :key="note.date">
-            <div class="devnote-meta">
-              <span class="devnote-date">{{ note.date }}</span>
-              <span class="devnote-tag" v-if="note.tag">{{ note.tag }}</span>
-            </div>
-            <h3 class="devnote-title">{{ note.title }}</h3>
-            <p class="devnote-body">{{ note.body }}</p>
-          </article>
-        </div>
 
-        <p class="devnotes-placeholder">
-          More dev notes coming soon. Follow along on
-          <a href="https://www.instagram.com/jm.studios/" target="_blank">Instagram via JM Studios</a>.
-        </p>
-      </div>
-    </section>
-
-    <div class="container"><div class="divider"></div></div>
-    <!-- ═══════════════ Screenshots ═══════════════ -->
-    <section class="section eb-sc-section">
-      <div class="container">
-        <h2 class="section-title">Images for Dev Notes</h2>
-        <p class="dev-intro">
-          Screenshots from each Dev Note.
-        </p>
-        
-<section onload="autoPlay()" style="margin-top: 1.5rem;">
+        <!-- ═══════════════ SCREENSHOTS CAROUSEL ═══════════════ -->
+        <section class="carousel-section" onload="autoPlay()">
           <div class="carousel-container">
             <!-- Slides -->
             <div class="carousel-track">
                   <div v-for="(sc, index) in screenshots"
                         :key="index" class="carousel-slide"
                         :class="{ active: index === currentIndex }">
-                        
                 <img :src="sc.src" :alt="sc.title"/>
                 <div class="text">{{ sc.title }}</div>
               </div>
             </div>
-
+            
             <!-- Controls -->
             <button class="arrows arrows-prev" aria-label="Previous screenshot" @click="prevSlide"><</button>
             <button class="arrows arrows-next" aria-label="Next screenshot" @click="nextSlide">></button>
@@ -117,9 +89,45 @@
             </div>
           </div>
         </section>
+
+        <div class="devnotes-carousel" role="region" aria-label="Development notes">
+          <article class="devnote-card" aria-live="polite">
+            <div class="devnote-meta">
+              <span class="devnote-date">{{ currentDevNote.date }}</span>
+            </div>
+            <h3 class="devnote-title">{{ currentDevNote.title }}</h3>
+            <p class="devnote-body">{{ currentDevNote.body }}</p>
+          </article>
+          <div class="devnotes-controls" role="group" aria-label="Development note navigation">
+            <button
+              class="arrows devnotes-arrow"
+              aria-label="Previous dev note"
+              @click="prevDevNote"
+            >&lt;</button>
+            <div class="indicators devnotes-indicators">
+              <button
+                v-for="(note, index) in devNotes"
+                :key="note.date"
+                :class="{ active: index === currentDevNoteIndex }"
+                :aria-label="`Show dev note: ${note.title}`"
+                :aria-current="index === currentDevNoteIndex ? 'true' : undefined"
+                @click="goToDevNote(index)"
+              ></button>
+            </div>
+            <button
+              class="arrows devnotes-arrow"
+              aria-label="Next dev note"
+              @click="nextDevNote"
+            >&gt;</button>
+          </div>
+        </div>
+
+        <p class="devnotes-placeholder">
+          More dev notes coming soon. Follow along on
+          <a href="https://www.instagram.com/jm.studios/" target="_blank">Instagram via JM Studios</a>.
+        </p>
       </div>
     </section>
-
   </main>
 </template>
 
@@ -137,7 +145,7 @@ const mechanics = [
   },
   {
     title: 'Meta Progression',
-    body: 'Earn Achievements to unlock Shards or use Somber, the currency dropped by enemies, to unlock new ships and shields to use in future runs.',
+    body: 'Complete challenges to unlock new Shards to enhance your ship\'s capabilities. Collect Somber from defeated enemies to unlock new ships, shields, and Strike-Craft. Each ship and shield has its own unique stats and abilities. Experiment with different combinations to find the perfect setup for your playstyle.',
   },
   {
     title: 'Customization',
@@ -148,25 +156,21 @@ const mechanics = [
 const devNotes = [
   {
     date: 'August 2026',
-    tag: 'Difficulty',
     title: 'Threat Escalation and Difficulty',
     body: 'Before loading into the game, you are prompted to select a rank: Ensing, Captain, or Admiral. Each rank increases the difficulty of the game and how fast the Threat Escalation Level (1-7) rises. The Threat Escalation Level increases the amount of bonuses enemies receive per round.'
   },
  {
     date: 'June 2026',
-    tag: 'Progression',
     title: 'Achievements and the Shop',
     body: 'I have recently begun adding Achievements and the Shop (name pending) to the game. Achievements are permanent unlocks that can be earned by completing specific objectives, while the Shop allows you to purchase ships, shields, and upgrades. So far the new menu where you can view your Achievements and access the Shop is complete. Achievements requires integration with Steam, so Earthborn Evo will officially be on Steam when the Achievements are complete (but not available yet).',
   },
   {
     date: 'May 2026',
-    tag: 'Anniversary',
     title: 'First Dev Note',
     body: 'Marking the 2 year anniversary of the project\'s inception, I have created the Dev Notes section to document my progress and insights. At this moment in time, I am completing the enviornmental stages. The final one is the Solar Hazard. Solar Flares rain down periodically applying Scorch as you fight the Xiual.',
   },
   {
     date: 'May 2024',
-    tag: 'Start',
     title: 'Development Begins',
     body: 'Following inspiration from the original Earthborn Evolution, https://www.construct.net/en/free-online-games/earthborn-evolution-1164/play, development for its remake / sequel  has begun under Hoots Games.', 
   }
@@ -179,6 +183,8 @@ const screenshots = [
 ];
 
 const currentIndex = ref(-1)
+const currentDevNoteIndex = ref(0)
+const currentDevNote = computed(() => devNotes[currentDevNoteIndex.value])
 let autoplayTimer
 
 function scheduleAutoPlay() {
@@ -201,6 +207,18 @@ const prevSlide = () => {
 const goToSlide = (index) => {
   currentIndex.value = index
   scheduleAutoPlay()
+}
+
+const nextDevNote = () => {
+  currentDevNoteIndex.value = (currentDevNoteIndex.value + 1) % devNotes.length
+}
+
+const prevDevNote = () => {
+  currentDevNoteIndex.value = (currentDevNoteIndex.value - 1 + devNotes.length) % devNotes.length
+}
+
+const goToDevNote = (index) => {
+  currentDevNoteIndex.value = index
 }
 
 nextSlide()
@@ -235,6 +253,10 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
   aspect-ratio: 16/9;
   border: 1px solid var(--border);
   transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+.carousel-section {
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
 }
 .carousel-container:hover {
   border-color: var(--border-mid);
@@ -299,7 +321,8 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
   border-color: var(--accent);
 }
 .arrows:focus-visible,
-.indicators span:focus-visible {
+.indicators span:focus-visible,
+.indicators button:focus-visible {
   outline: 2px solid var(--accent-bright);
   outline-offset: 2px;
 }
@@ -394,7 +417,7 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 /* ── Game Hero ─────────────────────────────────────────────── */
 .eb-hero {
   position: relative;
-  min-height: 85vh;
+  min-height: 90vh;
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -424,7 +447,7 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 }
 
 .eb-desc {
-  max-width: 560px;
+  max-width: 800px;
   font-size: 1rem;
   line-height: 1.75;
   margin-bottom: 2rem;
@@ -437,9 +460,10 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 
 /* ── Mechanics ─────────────────────────────────────────────── */
 .mechanics-showcase {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 3rem;
+  row-gap: 1.25rem;
   margin-top: 2.5rem;
 }
 .mechanic-row {
@@ -447,7 +471,7 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 }
 
 .mech-copy {
-  max-width: 760px;
+  max-width: none;
 }
 .mech-header {
   display: flex;
@@ -491,19 +515,55 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
   margin-bottom: 2.5rem;
   max-width: 560px;
 }
-.devnotes-list {
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-  max-width: 760px;
+.devnotes-carousel {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
 }
 .devnote-card {
   background: var(--bg-surface);
   border: 1px solid var(--border);
-  border-left: 2px solid var(--accent);
   border-radius: var(--radius);
-  padding: 1.5rem 1.75rem;
+  padding: 2rem 2rem;
   transition: border-color 0.2s;
+}
+.devnotes-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+.devnotes-arrow {
+  position: static;
+  transform: none;
+  flex: 0 0 34px;
+}
+.devnotes-indicators {
+  position: static;
+  left: auto;
+  bottom: auto;
+  transform: none;
+  z-index: auto;
+}
+.devnotes-indicators button {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  background: var(--text-dim);
+  border: 1px solid var(--border-mid);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s var(--ease), border-color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+.devnotes-indicators button.active {
+  background: var(--accent);
+  border-color: var(--accent-bright);
+}
+.devnotes-indicators button:hover {
+  background: var(--accent-bright);
+  border-color: var(--accent);
+  transform: translateY(-1px);
 }
 .devnote-meta {
   display: flex;
@@ -516,7 +576,7 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
   font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--text-dim);
+  color: var(--accent);
 }
 .devnote-tag {
   font-family: 'Rajdhani', sans-serif;
@@ -541,6 +601,7 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
   margin-top: 2rem;
   color: var(--text-dim);
   font-size: 0.9rem;
+  text-align: center;
 }
 
 /* ── Tech ──────────────────────────────────────────────────── */
@@ -568,6 +629,6 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 }
 
 @media (max-width: 600px) {
-  .mechanics-grid { grid-template-columns: 1fr; }
+  .mechanics-showcase { grid-template-columns: 1fr; }
 }
 </style>
