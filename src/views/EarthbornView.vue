@@ -8,8 +8,8 @@
       <div class="container eb-hero-content">
         <h1 class="eb-title">EARTHBORN EVO</h1>
         <p class="eb-desc">
-          Humanity is fighting a war against the Xiual Mind, an ancient psychic xenos race. Take flight and collect powerful
-          Shards, adapt your build each run, and push further towards the Conduit.
+          In the distant future of the 5th millenium, humanity is fighting an existential war against the Xiual Mind, an ancient psychic xenos race. 
+          The UES has launched Project: Evo to combat this threat. Take flight and collect powerful Shards, adapt your build each run, and push further towards the Conduit.
         </p>
       </div>
     </section>
@@ -124,7 +124,7 @@
 
         <p class="devnotes-placeholder">
           More dev notes coming soon. Follow along on
-          <a href="https://www.instagram.com/jm.studios/" target="_blank">Instagram via JM Studios</a>.
+          <a href="https://www.instagram.com/jm.studios.dev/" target="_blank">Instagram via JM Studios</a>.
         </p>
       </div>
     </section>
@@ -575,7 +575,6 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
   font-family: 'Rajdhani', sans-serif;
   font-size: 0.75rem;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--accent);
 }
 .devnote-tag {

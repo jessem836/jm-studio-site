@@ -24,27 +24,40 @@
              I am also a self-taught game developer, creating Earthborn Evo, a top-down arcade roguelike in Unreal Engine 5. 
              <br><br>
              Currently, I am employed at HelloFresh as a Systems Analyst, 
-             where I support and troubleshoot the warehouse and order-processing systems (WMS, WES, WCS) that run 24/7 fulfillment operations, 
-             while building reports and documentation that drive operational improvements.
+             where I support and troubleshoot the warehouse and automation systems (WES & WCS), utilize SQL for data analysis, 
+             and create scripts to automate tasks, all while building reports and documentation that drive operational improvements.
             <br><br>
              Take a look around to see my projects, skills, or get in touch!
             </p>
           </div>
           <div class="about-aside">
             <div class="about-stat-card">
-              <div class="stat">
-                <span class="stat-num">1.5</span>
-                <span class="stat-label">Years Experience</span>
+              <div class="resume-section">
+                <span class="resume-label">Education</span>
+                <strong>B.S. Computer Science</strong>
+                <span>Western Governors University</span>
               </div>
-              <div class="divider" style="margin: 1.25rem 0;"></div>
-              <div class="stat">
-                <span class="stat-num">2</span>
-                <span class="stat-label">Certifications</span>
+
+              <div class="resume-divider"></div>
+
+              <div class="resume-section">
+                <span class="resume-label">Current Role</span>
+                <strong>Systems Analyst</strong>
+                <span>HelloFresh</span>
               </div>
-              <div class="divider" style="margin: 1.25rem 0;"></div>
-              <div class="stat">
-                <span class="stat-num">B.S.</span>
-                <span class="stat-label">Computer Science</span>
+
+              <div class="resume-divider"></div>
+
+              <div class="resume-section">
+                <span class="resume-label">Core Skills</span>
+                <p class="resume-skills">Python | SQL | Bash | JavaScript | Jira | Git | Unreal Engine 5 | Vue.js</p>
+              </div>
+
+              <div class="resume-divider"></div>
+
+              <div class="resume-section">
+                <span class="resume-label">Certifications</span>
+                <p class="resume-skills">ITIL 4 Foundation | LPI Linux Essentials</p>
               </div>
             </div>
           </div>
@@ -143,19 +156,39 @@ position: relative; z-index: 1; padding-top: 8rem;
   border-radius: var(--radius);
   padding: 2rem;
 }
-.stat { text-align: center; }
-.stat-num {
-  display: block;
-  font-family: 'Rajdhani', sans-serif;
-  font-size: 2.2rem;
-  font-weight: 700;
-  color: var(--accent);
+
+.resume-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  text-align: left;
 }
-.stat-label {
-  font-size: 0.8rem;
+.resume-section strong {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.05rem;
+  color: var(--text);
+}
+.resume-section > span:last-child,
+.resume-skills {
+  font-size: 0.82rem;
+  color: var(--text-dim);
+  line-height: 1.5;
+}
+.resume-label {
+  margin-bottom: 0.15rem;
+  font-size: 0.68rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--text-dim);
+  color: var(--accent);
+}
+.resume-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 1.15rem 0;
+}
+.resume-skills {
+  margin: 0;
+  color: var(--text);
 }
 
 /* ── Page Previews ──────────────────────────────────────────── */

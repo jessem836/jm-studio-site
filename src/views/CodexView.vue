@@ -5,7 +5,7 @@
     <section class="codex-hero">
       <div class="codex-hero-grid"></div>
       <div class="container codex-hero-content">
-        <h1 class="codex-title">CODEX</h1>
+        <h1 class="codex-title">Codex</h1>
       </div>
     </section>
 
@@ -305,7 +305,7 @@ const loreEntries = [
     tag: 'Current',
     title: 'First Contact & The Existential War',
     content: [
-      'By the 5th millennium, humanity had colonized thousands of star systems, but their rampant use of the Jump-Drive had unknowingly rippled volatile energy back to the Conduit. When the psychic backlash reached the Conduit, trillions of Xiual minds were instantly erased from reality and the surviving Xiual were left reeling from the violent psychic wave.',
+      'By the 5th millennium, humanity had colonized hundreds of star systems, but their rampant use of the Jump-Drive had unknowingly rippled volatile energy back to the Conduit. When the psychic backlash reached the Conduit, trillions of Xiual minds were instantly erased from reality and the surviving Xiual were left reeling from the violent psychic wave.',
       'The Xiual Mind soon located the source of the psychic disturbance and traced it back to humanity. The Xiual sent fleets to the edges of the Milky Way, where UES High Command sent a squad of scout ships to investigate the psychic disturbance.',
       'Upon arrival, the scout ships were ambused by the Xiual fleet, but a lone fighter destroyed dozens of ships and sent back a distress signal. UES High Command sent reinforcements, but the Xiual had already left and begun their invasion of the Milky Way. The Existential War had begun.',
       'The UES could not match the Xiual’s psionic technology, so the UES HC began reverse engineering the debris of destroyed Xiual ships and created their own psionic tech, Project: Evo had begun.',
@@ -695,7 +695,6 @@ position: absolute;
   font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--text-muted);
   background: none;
   border: none;
@@ -762,7 +761,6 @@ position: absolute;
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.15em;
-  text-transform: uppercase;
   color: var(--accent);
   background: var(--accent-dim);
   border-radius: 3px;
@@ -828,7 +826,6 @@ position: absolute;
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--text-muted);
   background: var(--bg-surface);
   border: 1px solid var(--border);
@@ -882,7 +879,6 @@ position: absolute;
   font-size: 0.62rem;
   font-weight: 700;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   border-radius: 3px;
   padding: 0.1rem 0.45rem;
 }
@@ -990,7 +986,6 @@ position: absolute;
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--accent);
   margin-bottom: 0.9rem;
   display: flex;
@@ -1051,8 +1046,6 @@ position: absolute;
   color: var(--text-muted);
   line-height: 1.8;
   font-style: italic;
-  border-left: 2px solid var(--accent);
-  padding-left: 1rem;
 }
 
 /* Panel slide-in */
