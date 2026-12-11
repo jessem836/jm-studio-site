@@ -268,7 +268,7 @@ function toggleLore(id) {
 const loreEntries = [
   {
     id: 'Origins',
-    tag: 'Origins',
+    tag: 'Origins Part 1',
     title: 'Nuclear Unification & Solar Colonization',
     content: [
       'In the nuclear fires of an atomic war in the 22nd century, the surviving nations of the world united to bring unity, progress, and enlightenment. The United Earthborn Nations was created, this new global government ushered in an era of unprecedented cooperation and technological advancement.',
@@ -279,7 +279,7 @@ const loreEntries = [
 
   {
     id: 'UES',
-    tag: 'Origins',
+    tag: 'Origins Part 2',
     title: 'Psionic Energy & United Earthborn Systems',
     content: [
       'Near the beginning of the 4th millennium, satellites beyond the Oort Cloud began detecting strange energy readings. Dubbed "Psionic Energy", this mysterious force seemed to defy the known laws of physics, exhibiting psychic potential.',
@@ -291,7 +291,7 @@ const loreEntries = [
 
   {
     id: 'Xiual',
-    tag: 'Origins',
+    tag: 'Origins Part 3',
     title: 'The Xiual Mind & The Conduit',
     content: [
       'Deep in the Andromeda galaxy, the Xiual first came into being. Their origins are shrouded in mystery, but it is believed that sometime in the distant past, they were once latent psionic lifeforms with no connection to a greater consciousness.',
@@ -302,7 +302,7 @@ const loreEntries = [
 
   {
     id: 'FC',
-    tag: 'Current',
+    tag: 'Present Part 1',
     title: 'First Contact & The Existential War',
     content: [
       'By the 5th millennium, humanity had colonized hundreds of star systems, but their rampant use of the Jump-Drive had unknowingly rippled volatile energy back to the Conduit. When the psychic backlash reached the Conduit, trillions of Xiual minds were instantly erased from reality and the surviving Xiual were left reeling from the violent psychic wave.',
@@ -314,7 +314,7 @@ const loreEntries = [
 
   {
     id: 'PE',
-    tag: 'Current',
+    tag: 'Present Part 2',
     title: 'Earthborn Evo',
     content: [
       'Using the salvaged Xiual technology and harnessing the power of the Psionic Shards, the UES created experimental fighter units equipped with sapient combat AI, VISAR. UES High Command located the Xiual home system and launched Project: Evo, 100 pilots were selected to fly the new experimental fighters into the heart of the Xiual Mind and strike at the Conduit itself.',
@@ -324,7 +324,7 @@ const loreEntries = [
 
   {
     id: 'Shards',
-    tag: 'Misc',
+    tag: 'Miscellaneous',
     title: 'Psionic Shards, Resonance, & VISAR',
     content: [
       'VISAR, Virtual Integrated Support & Adaptive Reconnaissance, is the sapient combat AI developed for the experimental fighter of Project: Evo. VISAR is designed to interface with the HUD of the pilot and provide combat information.',
@@ -651,7 +651,7 @@ function selectAlly(ally) {
 /* ── Codex Hero ────────────────────────────────────────────── */
 .codex-hero {
   position: relative;
-  min-height: 40vh;
+  min-height:47.5vh;
   display: flex;
   align-items: flex-end;
   padding-bottom: 3.5rem;
@@ -664,13 +664,13 @@ position: absolute;
 }
 .codex-hero-content { position: relative; z-index: 1; padding-top: 8rem; }
 .codex-title {
-  font-size: clamp(3rem, 9vw, 7rem);
+  font-size: clamp(2.8rem, 8vw, 6.5rem);
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.06em;
   color: var(--text);
   line-height: 1;
-  margin: 0.4rem 0 0.5rem;
-  text-shadow: 0 0 80px rgba(43,150,255,0.18);
+  margin: 0.4rem 0 3rem;
+  text-shadow: 0 0 60px rgba(43,150,255,0.2);
 }
 
 /* ── Tab Nav ───────────────────────────────────────────────── */
@@ -980,7 +980,6 @@ position: absolute;
   margin-top: 0.3rem;
 }
 
-.panel-section {}
 .panel-section-label {
   font-family: 'Rajdhani', sans-serif;
   font-size: 0.7rem;

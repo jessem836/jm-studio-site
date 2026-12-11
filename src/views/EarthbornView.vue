@@ -29,8 +29,6 @@
           </RouterLink>
       </div>
     </section>
-
-    <div class="container"><div class="divider"></div></div>
     
     <!-- ═══════════════ MECHANICS ═══════════════ -->
     <section class="section">
@@ -140,12 +138,12 @@ const mechanics = [
     body: 'Inspired by games like Risk of Rain and classic top-down shooters like Space Invaders and Galaga. Fight endless waves of unique enemies and collect powerups. Between waves, or when dropped from an enemy, choose from randomized Shards that permanently modify your ship\'s stats and abilities. Be cautious, death is permanent.',
   },
   {
-    title: 'Stage Progression and Threat Escalation',
+    title: 'Waves and Threat Escalation',
     body: 'Each wave cycles through distinct stage environments with unique enemy types, envionmental hazards, and objectives. The longer you survive, the more difficult the game becomes. The Threat Escalation Level increases the amount of bonuses enemies receive per round and the amount of debuffs you recieve',
   },
   {
     title: 'Meta Progression',
-    body: 'Complete challenges to unlock new Shards to enhance your ship\'s capabilities. Collect Somber from defeated enemies to unlock new ships, shields, and Strike-Craft. Each ship and shield has its own unique stats and abilities. Experiment with different combinations to find the perfect setup for your playstyle.',
+    body: 'Complete challenges in the Command Center to unlock new Shards that can be found and used in future runs. Collect Somber Resonance from defeated ships to research and unlock new ships and shields in the Command Center as well.',
   },
   {
     title: 'Customization',
@@ -157,7 +155,7 @@ const devNotes = [
   {
     date: 'August 2026',
     title: 'Threat Escalation and Difficulty',
-    body: 'Before loading into the game, you are prompted to select a rank: Ensing, Captain, or Admiral. Each rank increases the difficulty of the game and how fast the Threat Escalation Level (1-7) rises. The Threat Escalation Level increases the amount of bonuses enemies receive per round.'
+    body: 'Before loading into the game, you are prompted to select a rank: Ensign, Captain, or Admiral. Each rank increases the difficulty of the game and how fast the Threat Escalation Level (1-7) rises. The Threat Escalation Level increases the amount of bonuses enemies receive per round.'
   },
  {
     date: 'June 2026',
@@ -367,57 +365,43 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 .preview-card {
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
+  gap: 0.65rem;
   background: var(--bg-surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 2.25rem;
+  padding: 1.5rem;
   text-decoration: none;
-  transition: all 0.25s ease;
-  position: relative;
-  overflow: hidden;
-}
-.preview-card::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 2px;
-  background: var(--accent);
-  opacity: 0;
-  transition: opacity 0.25s ease;
+  transition: border-color 0.2s ease, background-color 0.2s ease; transition: transform 0.2s ease;
 }
 .preview-card:hover {
   border-color: var(--accent);
-  transform: translateY(-4px);
-  box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+  background: var(--bg-surface);
+  transform: translateY(-3px);
 }
-.preview-card:hover::before { opacity: 1; }
 
 .preview-title {
-  font-size: 1.8rem;
-  font-weight: 700;
+  font-size: 1.35rem;
+  font-weight: 650;
   color: var(--text);
 }
 .preview-body {
   color: var(--text-muted);
-  font-size: 0.95rem;
-  line-height: 1.7;
+  font-size: 0.9rem;
+  line-height: 1.6;
   flex: 1;
 }
 .preview-cta {
   font-family: 'Rajdhani', sans-serif;
   font-weight: 600;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   color: var(--accent);
   letter-spacing: 0.04em;
-  margin-top: 0.5rem;
-  transition: gap 0.2s;
+  margin-top: 0.25rem;
 }
 
 /* ── Game Hero ─────────────────────────────────────────────── */
 .eb-hero {
   position: relative;
-  min-height: 90vh;
+  min-height: 95vh;
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -426,7 +410,7 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 .eb-hero-grid {
   position: absolute;
   inset: 0;
-  background-image: linear-gradient(to top, #07090d 0%, rgba(255,255,255,0) 25%),url("/img/EE_BG.JPG");
+  background-image: linear-gradient(to top, #07090d 0%, rgba(255,255,255,0) 33%),url("/img/EE_BG.JPG");
 }
 
 .eb-hero-content {
@@ -453,11 +437,6 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
   margin-bottom: 2rem;
 }
 
-@keyframes pulse {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.4; }
-}
-
 /* ── Mechanics ─────────────────────────────────────────────── */
 .mechanics-showcase {
   display: grid;
@@ -476,7 +455,7 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 .mech-header {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
+  gap: 0.5rem;
   margin-bottom: 0.5rem;
 }
 .mech-bullet {
@@ -496,7 +475,7 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 }
 .mech-title {
   font-family: 'Rajdhani', sans-serif;
-  font-size: clamp(1.2rem, 2vw, 1.7rem);
+  font-size: 1.5rem;
   font-weight: 700;
   color: var(--text);
   margin: 0;

@@ -51,10 +51,10 @@ ul { list-style: none; }
 }
 
 /* ── Sections ─────────────────────────────────────────────── */
-.section { padding: 6rem 0; }
+.section { padding: 4rem 0; }
 
 .section-title {
-  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  font-size: 3rem;
   font-weight: 700;
   color: var(--text);
   margin-bottom: 1.25rem;

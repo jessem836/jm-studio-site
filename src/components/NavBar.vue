@@ -140,9 +140,9 @@ onUnmounted(() => {
     top: calc(100% + 1rem);
     right: 0rem;
     width: 100%;
-    background: var(--bg-surface);
+    background: rgba(7, 9, 13, 0.92);
+    backdrop-filter: blur(14px);
     border: 1px solid var(--border);
-    border-radius: var(--radius);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
     padding: 0.75rem;
     flex-direction: column;

@@ -49,7 +49,7 @@
               <div class="resume-divider"></div>
 
               <div class="resume-section">
-                <span class="resume-label">Core Skills</span>
+                <span class="resume-label">Technical Skills</span>
                 <p class="resume-skills">Python | SQL | Bash | JavaScript | Jira | Git | Unreal Engine 5 | Vue.js</p>
               </div>
 
@@ -65,19 +65,16 @@
       </div>
     </section>
 
-    <div class="container"><div class="divider"></div></div>
     <!-- ═══════════════ PAGE PREVIEWS ═══════════════ -->
     <section class="section previews-section">
       <div class="container">
-        <h2 class="section-title">What's Here</h2>
         <div class="previews-grid">
 
           <RouterLink to="/earthborn" class="preview-card preview-game">
             <h3 class="preview-title">Earthborn Evo</h3>
             <p class="preview-body">
-              A top-down arcade roguelike — Galaga meets Risk of Rain.
-              Pilot a ship, collect Shards, survive endless alien hordes.
-              Follow the dev journey.
+              A solo project. A top-down arcade roguelike built in Unreal Engine 5. 
+              Fight waves of enemies, collect powerups, and unlock new ships and abilities.
             </p>
             <span class="preview-cta">Explore the game →</span>
           </RouterLink>
@@ -85,8 +82,8 @@
           <RouterLink to="/personal" class="preview-card preview-personal">
             <h3 class="preview-title">Personal</h3>
             <p class="preview-body">
-              National Parks photography, Warhammer 40K, and a
-              deeper look at who I am outside of IT and game development.
+              About me outside of work and game development. My hobbies and interests.
+              Collection of photos from my travels, and other personal projects I've worked on over the years.
             </p>
             <span class="preview-cta">See the gallery →</span>
           </RouterLink>
@@ -153,7 +150,6 @@ position: relative; z-index: 1; padding-top: 8rem;
 .about-stat-card {
   background: var(--bg-surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
   padding: 2rem;
 }
 
@@ -178,7 +174,6 @@ position: relative; z-index: 1; padding-top: 8rem;
   margin-bottom: 0.15rem;
   font-size: 0.68rem;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--accent);
 }
 .resume-divider {
@@ -192,59 +187,54 @@ position: relative; z-index: 1; padding-top: 8rem;
 }
 
 /* ── Page Previews ──────────────────────────────────────────── */
+.previews-section {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+}
+
+.previews-section .section-title {
+  margin-bottom: 1.25rem;
+  font-size: 2.25rem;
+}
+
 .previews-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-  margin-top: 2.5rem;
+  gap: 3.5rem;
 }
 .preview-card {
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
+  gap: 0.65rem;
   background: var(--bg-surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 2.25rem;
+  padding: 1.5rem;
   text-decoration: none;
-  transition: all 0.25s ease;
-  position: relative;
-  overflow: hidden;
-}
-.preview-card::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 2px;
-  background: var(--accent);
-  opacity: 0;
-  transition: opacity 0.25s ease;
+  transition: border-color 0.2s ease, background-color 0.2s ease; transition: transform 0.2s ease;
 }
 .preview-card:hover {
   border-color: var(--accent);
-  transform: translateY(-4px);
-  box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+  background: var(--bg-surface);
+  transform: translateY(-3px);
 }
-.preview-card:hover::before { opacity: 1; }
 .preview-title {
-  font-size: 1.8rem;
-  font-weight: 700;
+  font-size: 1.35rem;
+  font-weight: 650;
   color: var(--text);
 }
 .preview-body {
   color: var(--text-muted);
-  font-size: 0.95rem;
-  line-height: 1.7;
+  font-size: 0.9rem;
+  line-height: 1.6;
   flex: 1;
 }
 .preview-cta {
   font-family: 'Rajdhani', sans-serif;
   font-weight: 600;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   color: var(--accent);
   letter-spacing: 0.04em;
-  margin-top: 0.5rem;
-  transition: gap 0.2s;
+  margin-top: 0.25rem;
 }
 
 /* ── Responsive ─────────────────────────────────────────────── */
