@@ -243,10 +243,9 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 .carousel-container {
   position: relative;
   width: 100%;
-  max-width: 900px;
+  max-width: 1080px;
   overflow: hidden;
   background: var(--bg-surface);
-  border-radius: var(--radius);
   margin: 0 auto;
   aspect-ratio: 16/9;
   border: 1px solid var(--border);
@@ -443,7 +442,7 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
   grid-template-columns: repeat(2, minmax(0, 1fr));
   column-gap: 3rem;
   row-gap: 1.25rem;
-  margin-top: 2.5rem;
+  margin-top: 1.25rem;
 }
 .mechanic-row {
   padding: 1.2rem 0;
@@ -502,7 +501,6 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 .devnote-card {
   background: var(--bg-surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
   padding: 2rem 2rem;
   transition: border-color 0.2s;
 }

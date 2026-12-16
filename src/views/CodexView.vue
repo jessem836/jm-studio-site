@@ -651,7 +651,7 @@ function selectAlly(ally) {
 /* ── Codex Hero ────────────────────────────────────────────── */
 .codex-hero {
   position: relative;
-  min-height:47.5vh;
+  min-height:40vh;
   display: flex;
   align-items: flex-end;
   padding-bottom: 3.5rem;
@@ -729,7 +729,6 @@ position: absolute;
 .lore-item {
   background: var(--bg-surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
   overflow: hidden;
   transition: border-color 0.1s ease;
 }
@@ -847,7 +846,6 @@ position: absolute;
 .enemy-card {
   background: var(--bg-surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
   overflow: hidden;
   cursor: pointer;
   transition: all 0.22s ease;
@@ -957,7 +955,6 @@ position: absolute;
   width: 100px; height: 100px;
   background: var(--bg-elevated);
   border: 1px solid var(--border-mid);
-  border-radius: var(--radius);
   display: flex;
   align-items: center;
   justify-content: center;

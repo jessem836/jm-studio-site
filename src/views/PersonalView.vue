@@ -243,7 +243,6 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
   max-width: 600px;
   overflow: hidden;
   background: var(--bg-surface);
-  border-radius: var(--radius);
   margin: 0 auto;
   aspect-ratio: 4/3;
   border: 1px solid var(--border);
@@ -436,14 +435,7 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
   line-height: 1.7;
 }
 
-.gallery-intro code {
-  font-family: 'Fira Mono', monospace;
-  font-size: 0.85rem;
-  color: var(--accent);
-  background: var(--accent-dim);
-  padding: 0.1rem 0.4rem;
-  border-radius: 3px;
-}
+
 
 .minifig-gallery {
   margin-top: 2.5rem;
@@ -504,7 +496,6 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 .photo-card {
   position: relative;
   aspect-ratio: 4/3;
-  border-radius: var(--radius);
   overflow: hidden;
   cursor: pointer;
   border: 1px solid var(--border);
@@ -608,7 +599,6 @@ onBeforeUnmount(() => clearTimeout(autoplayTimer))
 }
 
 .lightbox-img-wrap {
-  border-radius: var(--radius);
   overflow: hidden;
   border: 1.5px solid var(--border-mid);
 }
